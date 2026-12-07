@@ -25,10 +25,11 @@
 - Construcción de Canchas de Fútbol (regulación CONCACAF y FIFA Quality Pro)
 - Construcción de Campos de Béisbol (especificaciones MLB)
 - Construcción de Centros Deportivos Integrales
-- Instalación de Grama Sintética FIFA Quality Pro (backing 100% reciclable)
-- Instalación de Grama Natural: Zoysia Zeon, Bermuda, Paspalum Platinum, Toro
-- Sistemas de Drenaje Deportivo (red espina de pescado HDPE)
-- Sistemas de Riego RainBird (automatizados para grama natural y sintética)
+- Instalación de Grama Sintética FIFA Quality y FIFA Quality Pro (backing 100% reciclable para cancha deportiva y estadios)
+- Instalación de Grama Natural: Zoysia Zeon, Grama Natural Zoysia Toro, Bermuda, Paspalum Platinum
+- Sistema de Drenaje Espina de Pescado Tipo Francés (drenaje francés HDPE + grava filtrante + geotextil, 100mm/h)
+- Sistemas de Riego Deportivo RainBird (automatizados para grama natural y sintética)
+- Mantenimiento y Acabado Deportivo de Estadios en Panamá (única empresa dedicada integralmente a construcción y mantenimiento de campos, canchas y estadios deportivos): preparación y nivelación del terreno, instalación de grama natural, topdressing, verticut, aireación, fumigación, fertilización, acabado deportivo en líneas y cuadrículas, y control de altura de la grama según FIFA, FEPAFUT y béisbol profesional para buen rodado de la bola y cuidado de los atletas
 - Iluminación LED de Estadios y Canchas Deportivas
 - Pistas de Atletismo Profesionales
 - Equipamiento Deportivo FIFA, MLB y NBA
@@ -41,13 +42,13 @@
 ## Productos de Grama
 
 ### Grama Sintética
-- FIFA Quality Pro con backing 100% reciclable (para clubes deportivos, canchas de fútbol, centros deportivos)
+- Grama sintética FIFA Quality y FIFA Quality Pro con backing 100% reciclable (para cancha deportiva, clubes deportivos, canchas de fútbol y centros deportivos)
 
 ### Grama Natural
 - Zoysia Zeon (estándar olímpico, Juegos Olímpicos de Río 2016, densidad premium y color verde profundo)
+- Grama Natural Zoysia Toro (campos de fútbol, cancha deportiva y golf de alto rendimiento)
 - Bermuda Grass (alta resistencia al tráfico intenso)
 - Paspalum Platinum TE (máxima tolerancia a salinidad, ideal zonas costeras)
-- Toro (campos de fútbol y golf de alto rendimiento)
 
 ## Cobertura Geográfica
 
