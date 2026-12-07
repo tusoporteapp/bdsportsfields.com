@@ -2,6 +2,23 @@
 
 > BD Sports Fields es la empresa líder en ingeniería deportiva, construcción de estadios FIFA Quality Pro, canchas de fútbol regulación CONCACAF, campos de béisbol MLB, centros deportivos, pistas de atletismo, instalación de grama sintética FIFA Quality Pro con backing 100% reciclable y grama natural premium en Panamá y toda Latinoamérica.
 
+## Páginas Principales y Especialidades
+
+- Inicio: https://bdsportsfields.com/
+- Canchas de Fútbol FIFA Quality Pro: https://bdsportsfields.com/canchas-de-futbol
+- Campos de Béisbol & Sóftbol MLB: https://bdsportsfields.com/campos-de-beisbol
+- Campos de Golf & Greens USGA/PGA: https://bdsportsfields.com/campos-de-golf
+- Campos de Polo & Equitación: https://bdsportsfields.com/campos-de-polo
+- Grama Natural Deportiva: https://bdsportsfields.com/grama-natural
+- Grama Natural Zeon Zoysia: https://bdsportsfields.com/grama-zeon-zoysia
+- Grama Natural Platinum TE Paspalum: https://bdsportsfields.com/grama-platinum-te-paspalum
+- Movimiento de Tierras y Nivelación Láser: https://bdsportsfields.com/movimiento-de-tierras
+- Sistemas de Drenaje Deportivo: https://bdsportsfields.com/sistemas-de-drenaje
+- Sistemas de Riego Automatizado Rain Bird: https://bdsportsfields.com/sistemas-de-riego
+- Reserva Hídrica, Pozos y Tanques: https://bdsportsfields.com/reserva-hidrica
+- Instalación de Superficies Deportivas: https://bdsportsfields.com/instalacion-de-superficie
+- Mantenimiento Profesional de Campos: https://bdsportsfields.com/mantenimiento-pro
+
 ## Servicios Principales
 
 - Construcción de Estadios FIFA Quality Pro (proyecto llave en mano)
@@ -9,7 +26,7 @@
 - Construcción de Campos de Béisbol (especificaciones MLB)
 - Construcción de Centros Deportivos Integrales
 - Instalación de Grama Sintética FIFA Quality Pro (backing 100% reciclable)
-- Instalación de Grama Natural: Zoysia Zeon, Bermuda, Soyza, Paspalum Platinum, Toro
+- Instalación de Grama Natural: Zoysia Zeon, Bermuda, Paspalum Platinum, Toro
 - Sistemas de Drenaje Deportivo (red espina de pescado HDPE)
 - Sistemas de Riego RainBird (automatizados para grama natural y sintética)
 - Iluminación LED de Estadios y Canchas Deportivas
@@ -27,9 +44,8 @@
 - FIFA Quality Pro con backing 100% reciclable (para clubes deportivos, canchas de fútbol, centros deportivos)
 
 ### Grama Natural
-- Zoysia Zeon (estándar olímpico, Juegos Olímpicos de Río 2016)
+- Zoysia Zeon (estándar olímpico, Juegos Olímpicos de Río 2016, densidad premium y color verde profundo)
 - Bermuda Grass (alta resistencia al tráfico intenso)
-- Soyza (densidad premium, color verde profundo)
 - Paspalum Platinum TE (máxima tolerancia a salinidad, ideal zonas costeras)
 - Toro (campos de fútbol y golf de alto rendimiento)
 
