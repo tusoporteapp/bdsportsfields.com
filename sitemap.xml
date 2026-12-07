@@ -111,6 +111,13 @@
     <priority>0.90</priority>
   </url>
 
+  <url>
+    <loc>https://bdsportsfields.com/grama-bermuda</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
   <!-- Servicios de Mantenimiento y Acabado Deportivo -->
   <url>
     <loc>https://bdsportsfields.com/corte-y-acabado-deportivo</loc>
